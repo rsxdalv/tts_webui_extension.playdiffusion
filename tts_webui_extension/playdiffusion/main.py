@@ -5,7 +5,7 @@ import gradio as gr
 from . import api
 
 NOTICE = (
-    "PlayDiffusion by [PlayAI](https://github.com/playht/PlayDiffusion) (Apache-2.0, archived, English only). "
+    "PlayDiffusion by [PlayAI](https://github.com/playht/PlayDiffusion) (Apache-2.0, no commits since October 2025, English only). "
     "Replace words in a recording of up to 15 seconds: the rest is kept and the new words are generated in the same voice. "
     "Runs on CPU in about 6 GiB of RAM; one edit takes a few minutes on 4 cores. The first run downloads 10.3 GB of weights."
 )

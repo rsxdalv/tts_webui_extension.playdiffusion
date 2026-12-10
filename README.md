@@ -4,7 +4,7 @@
 give it a recording, what it says, and what it should say, and it regenerates only the changed words in the same voice.
 It runs on **CPU** in about **6 to 8 GiB of RAM**, one model in memory at a time.
 
-English only. Recordings of up to 15 seconds. Upstream (PlayAI) is archived, Apache-2.0; the weights are
+English only. Recordings of up to 15 seconds. Upstream (PlayAI) is Apache-2.0 and has had no commit since 1 October 2025; the weights are
 [`PlayHT/PlayDiffusion`](https://huggingface.co/PlayHT/PlayDiffusion) (Apache-2.0, 10.3 GB, downloaded on first use).
 
 **Linux (x86_64) and macOS (Apple silicon) only.** PlayDiffusion needs `fairseq2n`, which has no Windows wheel (use WSL).
@@ -82,7 +82,7 @@ state is never read.
 
 `tts_webui_extension/playdiffusion/_upstream/` is a copy of upstream `src/playdiffusion` at
 `f2204ba3f4b2aefa04d7ecaf927327772762d010` (Apache-2.0, see `LICENSE-UPSTREAM-APACHE-2.0`). It is vendored, not installed,
-because upstream does not run on CPU as released (CUDA streams, a CUDA memory manager, fp16 defaults) and is archived, so the fix
+because upstream does not run on CPU as released (CUDA streams, a CUDA memory manager, fp16 defaults) and has had no commit since October 2025, so a fix
 cannot go upstream. The changes, all listed in `_upstream/CHANGES.md`:
 
 - CUDA streams and `GPUMemoryManager` removed; fp32 and CPU defaults; `mmap=True` checkpoint loading.
